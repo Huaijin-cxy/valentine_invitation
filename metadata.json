@@ -1,0 +1,7 @@
+{
+  "name": "Xinyue & Felix Valentine Invitation",
+  "description": "A romantic, interactive Valentine's Day invitation for Felix from Xinyue, featuring AI-generated love poems and playful interactions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
